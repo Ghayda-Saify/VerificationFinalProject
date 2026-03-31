@@ -46,4 +46,4 @@ The testbench tracked several critical coverage points to ensure no corner case 
 [cite_start]The use of **constrained-random testing + functional coverage** proved highly effective[cite: 71]. [cite_start]Despite the DUT's instability, the testbench reached 100% coverage and successfully isolated critical design bugs, confirming the robustness of the verification environment[cite: 71].
 
 ---
-[cite_start]*This project was completed as part of the Final Assignment for the Verification Course.* [cite: 1]
+*This project was completed as part of the Final Assignment for the Verification Course.*
